@@ -1,9 +1,11 @@
+#, fuzzy
 msgid ""
 msgstr ""
+"#-#-#-#-#  it_IT.slint-scripts.po (slint)  #-#-#-#-#\n"
 "Project-Id-Version: slint\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-06-07 19:03+0200\n"
-"PO-Revision-Date: 2025-06-11 12:11\n"
+"POT-Creation-Date: 2026-03-02 17:04-0500\n"
+"PO-Revision-Date: 2025-08-06 18:59\n"
 "Last-Translator: \n"
 "Language-Team: Italian\n"
 "Language: it_IT\n"
@@ -16,128 +18,8 @@ msgstr ""
 "X-Crowdin-Language: it\n"
 "X-Crowdin-File: /slint-scripts/slint-scripts.pot\n"
 "X-Crowdin-File-ID: 46\n"
-
-# File: clean-kernels.sh, line: 12
-# File: speak-with, line: 9
-# File: speakup-restore, line: 4
-# File: speakup-save, line: 4
-msgid "Please run this script as root."
-msgstr "Sei pregato di eseguire questo script come root."
-
-# File: clean-kernels.sh, line: 37
-#, sh-format
-msgid "$i is not in use. Do you want to remove it?"
-msgstr ""
-
-# File: clean-kernels.sh, line: 39
-msgid "Type yes or no: "
-msgstr "Digità yes o no: "
-
-# File: clean-kernels.sh, line: 62
-# File: clean-kernels.sh, line: 83
-#, sh-format
-msgid "The version of $i does not match that of an installed kernel package."
-msgstr ""
-
-# File: clean-kernels.sh, line: 64
-# File: clean-kernels.sh, line: 85
-msgid "Do you want to remove it? Type yes or no: "
-msgstr ""
-
-# File: clean-kernels.sh, line: 100
-#, sh-format
-msgid "Stale initramfs $i removed."
-msgstr ""
-
-# File: list-espeak-ng-voices, line: 14
-# File: list-espeak-ng-voices, line: 44
-msgid "To use one of theses voices with espeakup, set it in /etc/espeakup.conf."
-msgstr "Per utilizzare una di queste voci con espeakup, impostale in /etc/espeakup.conf."
-
-# File: list-espeak-ng-voices, line: 15
-# File: list-espeak-ng-voices, line: 45
-# File: list-espeak-ng-voices, line: 64
-msgid "For instance, to use the voice: "
-msgstr "Ad esempio, per utilizzare la voce: "
-
-# File: list-espeak-ng-voices, line: 17
-# File: list-espeak-ng-voices, line: 47
-msgid "write:"
-msgstr "scrivi:"
-
-# File: list-espeak-ng-voices, line: 19
-# File: list-espeak-ng-voices, line: 49
-# File: list-espeak-ng-voices, line: 71
-msgid "in /etc/espeakup.conf."
-msgstr "in /etc/espeakup.conf."
-
-# File: list-espeak-ng-voices, line: 21
-msgid "Do you want to list also the mbrola voices? [y/N]"
-msgstr "Desideri elencare anche le voci mbrola? [y/N]"
-
-# File: list-espeak-ng-voices, line: 40
-msgid "Installed mbrola voices:"
-msgstr "Voci mbrola installate:"
-
-# File: list-espeak-ng-voices, line: 51
-# File: list-espeak-ng-voices, line: 63
-msgid "Other mbrola voices could be used if installed."
-msgstr "Se installate, potrebbero essere utilizzate altre voci di mbrola."
-
-# File: list-espeak-ng-voices, line: 52
-msgid "Do you want to display them? [Y/n] "
-msgstr "Desideri mostrarle? [Y/n] "
-
-# File: list-espeak-ng-voices, line: 59
-msgid "Not Installed mbrola voices:"
-msgstr "Voci mbrola non installate:"
-
-# File: list-espeak-ng-voices, line: 66
-msgid "type as root:"
-msgstr "digita come root:"
-
-# File: list-espeak-ng-voices, line: 69
-msgid "then write:"
-msgstr "poi scrivi:"
-
-# File: list_boot_entries, line: 10
-msgid "Please run this command as root."
-msgstr "Sei pregato di eseguire questo comando come root."
-
-# File: list_boot_entries, line: 14
-msgid "The file /boot/grub/grub.cfg does not exist."
-msgstr "Il file /boot/grub/grub.cfg non esiste."
-
-# File: list_boot_entries, line: 15
-msgid "Prior to runninng this command you should install grub and run either:"
-msgstr "Prima di eseguire questo comando, dovresti installare grup ed eseguire:"
-
-# File: list_boot_entries, line: 17
-msgid "or if this command does not exist:"
-msgstr "o se questo comando non esiste:"
-
-# File: list_boot_entries, line: 35
-msgid "After booting, the boot menu will be displayed as above."
-msgstr "Dopo l'avvio, il menu d'avvio sarà mostrato come sopra."
-
-# File: list_boot_entries, line: 38
-msgid "To navigate in the menu you will use the down and up arrow keys, then\n"
-"press Enter to use the selected boot entry."
-msgstr "Per navigare nel menu, utilizzerai i tasti freccia giù e su, poi, premerai Invio per utilizzare la voce d'avvio selezionata."
-
-# File: list_boot_entries, line: 41
-msgid "To display the boot entries inside a submenu, select it then press Enter."
-msgstr ""
-
-# File: list_boot_entries, line: 43
-msgid "To boot directly the most recent snapshot (if any), just press 1."
-msgstr "Per avviare direttamente l'istantanea più recente (se presente), basta premere 1."
-
-# File: list_boot_entries, line: 49
-# File: list_boot_entries, line: 56
-# File: list_boot_entries, line: 63
-msgid "Press q quit this display."
-msgstr "Premi 1 per uscire da questa schermata."
+"#-#-#-#-#  it_IT.po  #-#-#-#-#\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 
 # File: login-chooser, line: 12
 # File: rescuebootstick, line: 7
@@ -191,11 +73,13 @@ msgstr "è correntemente impostato."
 
 # File: login-chooser, line: 53
 msgid "To reboot immediatly press R then Enter, else just press Enter."
-msgstr "Per riavviare immediatamente premi R poi Invio, altrimenti premi Invio."
+msgstr ""
+"Per riavviare immediatamente premi R poi Invio, altrimenti premi Invio."
 
 # File: login-chooser, line: 60
 msgid "If you want speech at login press S then Enter, else just press Enter."
-msgstr "Se vuoi parlare all'accesso premi S poi Invio, altrimenti premi solo Invio."
+msgstr ""
+"Se vuoi parlare all'accesso premi S poi Invio, altrimenti premi solo Invio."
 
 # File: login-chooser, line: 92
 msgid "You will have speech at login."
@@ -215,7 +99,9 @@ msgstr "L'acceso si verificherà in modalità testuale al prossimo avvio."
 
 # File: login-chooser, line: 132
 msgid "If you need speech type one of these commands before rebooting:"
-msgstr "Se necessiti l'uso del dialogo, digita uno di questi comandi prima del riavvio:"
+msgstr ""
+"Se necessiti l'uso del dialogo, digita uno di questi comandi prima del "
+"riavvio:"
 
 # File: login-chooser, line: 153
 # File: login-chooser, line: 169
@@ -247,203 +133,12 @@ msgstr "Orca è stato disabilitato per te."
 msgid "File ~/.config/autostart/startorca.desktop not found."
 msgstr "File ~/.config/autostart/startorca.desktop non trovato."
 
-# File: orca-on, line: 5
-msgid "Start a graphical environment as root with speech is not advisable."
-msgstr "Avviare un ambiente grafico come root con voce, è sconsigliato."
-
-# File: orca-on, line: 35
-msgid "Orca has been enabled for you."
-msgstr "Orca è stato abilitato per te."
-
-# File: plank-off, line: 8
-# File: plank-on, line: 8
-msgid "You need to install plank-reloaded first."
-msgstr ""
-
-# File: plank-off, line: 19
-msgid "plank has been disabled."
-msgstr ""
-
-# File: plank-off, line: 20
-msgid "To enable it type plank-on"
-msgstr ""
-
-# File: plank-on, line: 19
-msgid "plank has been enabled."
-msgstr ""
-
-# File: plank-on, line: 20
-msgid "To disable it type plank-off"
-msgstr ""
-
-# File: rescuebootstick, line: 18
-msgid "Do you want to make a rescue boot stick of an USB flash drive? "
-msgstr "Desideri rendere un'unità flash USB, una chiavetta d'avvio di sicurezza? "
-
-# File: rescuebootstick, line: 20
-msgid "Please type yes or no: "
-msgstr "Sei pregato di digitare yes o no: "
-
-# File: rescuebootstick, line: 30
-msgid "Plug in the USB boot stick, then press Enter."
-msgstr "Collega la chiavetta d'avvio USB, poi, premi Invio."
-
-# File: rescuebootstick, line: 43
-msgid "We didn't find a newly inserted USB flash drive."
-msgstr "Non abbiamo trovato alcuna unità flash USB inserita di recente."
-
-# File: rescuebootstick, line: 44
-msgid "Maybe it was already inserted?"
-msgstr "Forse è già stata inserita?"
-
-# File: rescuebootstick, line: 46
-msgid "If you want to try again remove it then type yes, else type no: "
-msgstr "Se desideri riprovare, rimuovila, poi digita 'yes', altrimenti, digita 'no': "
-
-# File: rescuebootstick, line: 63
-msgid "This drive will be used as rescue boot stick."
-msgstr "Questa unità sarà utilizzata come una chiavetta di avvio di sicurezza."
-
-# File: rescuebootstick, line: 65
-msgid "If you accept all data currently stored on it will be lost!"
-msgstr "Se accetti, tutti i dati correntemente memorizzati andranno persi!"
-
-# File: rescuebootstick, line: 66
-msgid "You will confirm that want to use this one, choose another one or give up."
-msgstr "Confermerai se desideri utilizzare questa, sceglierne un'altra o lasciar perdere."
-
-# File: rescuebootstick, line: 68
-msgid "Type yes to use it, no to try another one or q to give up: "
-msgstr "Digità 'yes' per utilizzarla, 'no' per provarne un'altra o 'q' per lasciar perdere: "
-
-# File: rescuebootstick, line: 72
-msgid "Remove this USB flash drive, then press Enter: "
-msgstr "Rimuovi quest'unità flash USB, poi premi Invio: "
-
-# File: rescuebootstick, line: 80
-msgid "Several newly inserted drives have been detected!"
-msgstr "Sono state rilevate numerose unità appena inserite!"
-
-# File: rescuebootstick, line: 81
-msgid "No rescue boot disk can be made now."
-msgstr "Impossibile creare alcun disco di avvio di sicurezza, ora."
-
-# File: rescuebootstick, line: 82
-msgid "Press Enter to continue."
-msgstr "Premi Invio per continuare."
-
-# File: rescuebootstick, line: 88
-msgid "Please wait while we prepare the booting equipment..."
-msgstr "Sei pregato di attendere mentre prepariamo l'equipaggiamento d'avvio..."
-
-# File: rescuebootstick, line: 97
-msgid "Writing the booting equipment on the stick..."
-msgstr "Scrittura dell'equipaggiamento di avvio sulla chiavetta..."
-
-# File: rescuebootstick, line: 105
-msgid "Done. You may now remove the rescue boot stick."
-msgstr "Fatto. Ora, puoi rimuovere la chiavetta di avvio di sicurezza."
-
-# File: session-chooser, line: 16
-msgid "Running a graphical session as root is not allowed."
-msgstr "Eseguire una sessione grafica come di root non è consentito."
-
-# File: session-chooser, line: 28
-msgid "Your default session is not set."
-msgstr "La tua sessione predefinita non è impostata."
-
-# File: session-chooser, line: 30
-msgid "Your session is currently set to"
-msgstr "La tua sessione è correntemente impostata a"
-
-# File: session-chooser, line: 36
-msgid "Usage: session-chooser <desktop session>"
-msgstr "Utilizzo: session-chooser <desktop session>"
-
-# File: session-chooser, line: 37
-msgid "Available desktop sessions:"
-msgstr "Sessioni desktop disponibili:"
-
-# File: session-chooser, line: 46
-#, sh-format
-msgid "The session $session is not available"
-msgstr ""
-
-# File: session-chooser, line: 68
-#, sh-format
-msgid "Your default session has been set to"
-msgstr "La tua sessione predefinita è stata impostata a"
-
-# File: spd-list, line: 7
-msgid "This script lists languages and synthesizers available for applications\n"
-"relying on Speech Dispatcher, like Orca or speech-up.\n"
-"Each command below answers the question following it.\n"
-"Don't type the quotes surrounding the command."
-msgstr "Questo script elenca linguaggi e sintetizzatori disponibili per le applicazioni che si affidano a Speech Dispatcher, come Orca o Speech-up.\n"
-"Ogni comando di seguito risponde alla domande che lo segue.\n"
-"Non digitare le virgolette circostanti al comando."
-
-# File: spd-list, line: 11
-msgid "\"spd-list\" usage"
-msgstr "Utilizzo di \"spd-list\""
-
-# File: spd-list, line: 12
-msgid "\"spd-list -s\" available synthesizers?"
-msgstr "Sintetizzatori \"spd-list -s\" disponibili?"
-
-# File: spd-list, line: 13
-msgid "\"spd-list -l\" available languages codes?"
-msgstr "Codici linguistici \"spd-list -l\" disponibili?"
-
-# File: spd-list, line: 14
-msgid "\"spd-list -ls\" <synthesizer> languages available for this synthesizer?"
-msgstr "Lingue \"spd-list -ls\" <synthesizer> disponibili per questo sintetizzatore?"
-
-# File: spd-list, line: 15
-msgid "\"spd-list -sl\" <language code> synthesizers providing voices in this language?"
-msgstr "Sintetizzatori \"spd-list -sl\" <language code> che forniscono voci in questa lingua?"
-
-# File: spd-list, line: 16
-msgid "The language code has most often two characters, like 'en' 'es' or 'fr'."
-msgstr "Il codice della lingua contiene spesso due caratteri, come 'it', 'en' o 'es'."
-
-# File: spd-list, line: 21
-# File: spd-list, line: 54
-# File: spd-list, line: 101
-msgid "is not a valid command."
-msgstr "non è un comando valido."
-
-# File: spd-list, line: 31
-msgid "Installed synthesizers:"
-msgstr "Sintetizzatori installati:"
-
-# File: spd-list, line: 47
-msgid "Available languages: "
-msgstr "Lingue disponibili: "
-
-# File: spd-list, line: 62
-msgid "is not the name of an available synthesizer"
-msgstr "non è il nome di un sintetizzatore disponibile"
-
-# File: spd-list, line: 71
-msgid "No information available about languages for "
-msgstr "Nessuna informazione disponibile sulle lingue per "
-
-# File: spd-list, line: 74
-msgid "Available languages codes for "
-msgstr "Codici linguistici disponibili per "
-
-# File: spd-list, line: 91
-msgid "No installed synthesizer provides the language "
-msgstr "Nessun sintetizzatore installato fornisce la lingua "
-
-# File: spd-list, line: 94
-msgid "The language "
-msgstr "La lingua "
-
-# File: spd-list, line: 96
-msgid "is provided by: "
-msgstr "è forito da: "
+# File: clean-kernels.sh, line: 12
+# File: speak-with, line: 9
+# File: speakup-restore, line: 4
+# File: speakup-save, line: 4
+msgid "Please run this script as root."
+msgstr "Sei pregato di eseguire questo script come root."
 
 # File: speak-with, line: 28
 msgid "Usage: speak_with <screen reader> or <hard synthesizer> or 'none'"
@@ -459,7 +154,8 @@ msgstr "o uno dei sintetizzatori rigidi supportati:"
 
 # File: speak-with, line: 33
 msgid "or type  \"speak-with none\" to mute all screen readers."
-msgstr "o digita \"speak-with none\" per silenziare tutti i lettori dello schermo."
+msgstr ""
+"o digita \"speak-with none\" per silenziare tutti i lettori dello schermo."
 
 # File: speak-with, line: 48
 msgid "is not a valid argument of this command."
@@ -522,12 +218,129 @@ msgstr "Impossibile passare al sintetizzatore "
 
 # File: speak-with, line: 173
 msgid "Do you also want to use this hard synthesizer at next boot? [Y/n] "
-msgstr "Desideri anche utilizzare questo sintetizzatore rigido al prossimo avvio? [Y/n] "
+msgstr ""
+"Desideri anche utilizzare questo sintetizzatore rigido al prossimo avvio? [Y/"
+"n] "
+
+# File: clean-kernels.sh, line: 37
+#, sh-format
+msgid "$i is not in use. Do you want to remove it?"
+msgstr ""
+
+# File: clean-kernels.sh, line: 39
+msgid "Type yes or no: "
+msgstr "Digità yes o no: "
+
+# File: clean-kernels.sh, line: 62
+# File: clean-kernels.sh, line: 83
+#, sh-format
+msgid "The version of $i does not match that of an installed kernel package."
+msgstr ""
+
+# File: clean-kernels.sh, line: 64
+# File: clean-kernels.sh, line: 85
+msgid "Do you want to remove it? Type yes or no: "
+msgstr ""
+
+# File: clean-kernels.sh, line: 100
+#, sh-format
+msgid "Stale initramfs $i removed."
+msgstr ""
+
+msgid "Slint stable mirror (recommended)"
+msgstr "Mirror stabile di Slint (consigliato)"
+
+msgid "Slint testing mirror"
+msgstr "Mirror di test di Slint"
+
+msgid "Usage: toggle-mirror"
+msgstr "Uso: toggle-mirror"
+
+msgid ""
+"This script switches the active Slint repository between the stable mirror "
+"and the testing mirror."
+msgstr ""
+"Questo script commuta il repository Slint attivo tra il mirror stabile e il "
+"mirror di test."
+
+msgid ""
+"No supported active Slint mirror was found in /etc/slapt-get/slapt-getrc."
+msgstr ""
+"Nessun mirror Slint attivo supportato è stato trovato in /etc/slapt-get/"
+"slapt-getrc."
+
+msgid ""
+"More than one supported active Slint mirror was found in /etc/slapt-get/"
+"slapt-getrc."
+msgstr ""
+"In /etc/slapt-get/slapt-getrc è stato trovato più di un mirror Slint attivo "
+"supportato."
+
+msgid ""
+"Changing to testing is not recommended unless you know what you are doing."
+msgstr ""
+"Passare al testing non è consigliato a meno che tu non sappia cosa stai "
+"facendo."
+
+msgid ""
+"Packages may be in a broken state and could potentially leave your machine "
+"unusable."
+msgstr ""
+"I pacchetti potrebbero essere in uno stato non funzionante e potrebbero "
+"potenzialmente rendere inutilizzabile il computer."
+
+msgid ""
+"If you are sure you want to continue, please type YES in all caps to "
+"continue."
+msgstr ""
+"Se sei sicuro di voler continuare, digita YES tutto in maiuscolo per "
+"continuare."
+
+msgid "The file $configFile does not exist."
+msgstr "Il file $configFile non esiste."
+
+msgid "Currently you are on the Slint stable mirror."
+msgstr "Attualmente stai usando il mirror stabile di Slint."
+
+msgid "No change made."
+msgstr "Nessuna modifica effettuata."
+
+msgid "You are still using the $currentName: $currentUrl."
+msgstr "Stai ancora usando $currentName: $currentUrl."
+
+msgid "Currently you are on the Slint testing mirror."
+msgstr "Attualmente stai usando il mirror di test di Slint."
+
+msgid "Creating a backup of $configFile as $backupFile."
+msgstr "Creazione di un backup di $configFile come $backupFile."
+
+msgid "Failed to create a backup of the configuration file."
+msgstr "Impossibile creare un backup del file di configurazione."
+
+msgid "Failed to create a temporary file."
+msgstr "Impossibile creare un file temporaneo."
+
+msgid "Updating the active Slint mirror in $configFile."
+msgstr "Aggiornamento del mirror Slint attivo in $configFile."
+
+msgid "Failed to update the configuration file."
+msgstr "Impossibile aggiornare il file di configurazione."
+
+msgid "Failed to install the updated configuration file."
+msgstr "Impossibile installare il file di configurazione aggiornato."
+
+msgid "You are now using the $targetName: $targetUrl."
+msgstr "Ora stai usando $targetName: $targetUrl."
+
+msgid "Please run slapt-get -u before installing or upgrading packages."
+msgstr "Esegui slapt-get -u prima di installare o aggiornare i pacchetti."
 
 # File: speakup-restore, line: 9
 # File: speakup-restore, line: 12
 msgid "speakup being not in use, there is no setting to restore."
-msgstr "Poiché speakup non è in utilizzo, non è presente alcuna impostazione da ripristinare."
+msgstr ""
+"Poiché speakup non è in utilizzo, non è presente alcuna impostazione da "
+"ripristinare."
 
 # File: speakup-restore, line: 36
 msgid "No speakup settings saved for "
@@ -541,43 +354,6 @@ msgstr "quindi, nulla da ripristinare."
 msgid "speakup settings have been restored for "
 msgstr "le impostazioni di speakup sono state ripristinate per "
 
-# File: speakup-save, line: 8
-# File: speakup-save, line: 14
-msgid "speakup being not in use, there is no setting to save."
-msgstr "Poiché speakup non è in utilizzo, non è presente alcuna impostazione da salvare."
-
-# File: speakup-save, line: 26
-msgid "espeakup and speechd-up are both running, not saving settings."
-msgstr "espeakup e speechd-up sono entrambe in esecuzione, non salvando le impostazioni."
-
-# File: speakup-save, line: 30
-msgid "neither espeakup nor speechd-up is running, not saving settings."
-msgstr "né espeakup né speechd-up sono in esecuzione, non salvando le impostazioni."
-
-# File: speakup-save, line: 51
-msgid "Current speakup settings have been saved in "
-msgstr "Le impostazioni di Speakup correnti sono state salvate in "
-
-# File: switch-emerald-theme, line: 10
-msgid "Running this script as root is not allowed."
-msgstr ""
-
-# File: switch-emerald-theme, line: 15
-msgid "This script should be used in a graphical environment"
-msgstr ""
-
-# File: switch-emerald-theme, line: 20
-msgid "The compiz window manager should run to try Emerald themes"
-msgstr ""
-
-# File: switch-emerald-theme, line: 22
-msgid "Do you want to start it? (y/N): "
-msgstr ""
-
-# File: switch-emerald-theme, line: 34
-msgid "Try Emerald themes, Esc to exit."
-msgstr ""
-
 # File: switch-off, line: 12
 # File: switch-on, line: 13
 msgid "emacspeak (The Complete Audio Desktop, based on emacs)"
@@ -586,7 +362,9 @@ msgstr "emacspeak (Il Desktop Audio Completo, basato su emacs)"
 # File: switch-off, line: 13
 # File: switch-on, line: 14
 msgid "speechd-el (Emacs client to speech synthesizers and Braille displays)"
-msgstr "speechd-el (Client di Emacs per i sintetizzatori vocali e le visualizzazioni in Braille)"
+msgstr ""
+"speechd-el (Client di Emacs per i sintetizzatori vocali e le visualizzazioni "
+"in Braille)"
 
 # File: switch-off, line: 20
 # File: switch-on, line: 23
@@ -627,19 +405,488 @@ msgstr "emacspeak è disabilitato."
 msgid "speechd-el is disabled."
 msgstr "speechd-el è disabilitato."
 
+# File: switch-emerald-theme, line: 10
+msgid "Running this script as root is not allowed."
+msgstr ""
+
+# File: switch-emerald-theme, line: 15
+msgid "This script should be used in a graphical environment"
+msgstr ""
+
+# File: switch-emerald-theme, line: 20
+msgid "The compiz window manager should run to try Emerald themes"
+msgstr ""
+
+# File: switch-emerald-theme, line: 22
+msgid "Do you want to start it? (y/N): "
+msgstr ""
+
+# File: switch-emerald-theme, line: 34
+msgid "Try Emerald themes, Esc to exit."
+msgstr ""
+
+# File: spd-list, line: 7
+msgid ""
+"This script lists languages and synthesizers available for applications\n"
+"relying on Speech Dispatcher, like Orca or speech-up.\n"
+"Each command below answers the question following it.\n"
+"Don't type the quotes surrounding the command."
+msgstr ""
+"Questo script elenca linguaggi e sintetizzatori disponibili per le "
+"applicazioni che si affidano a Speech Dispatcher, come Orca o Speech-up.\n"
+"Ogni comando di seguito risponde alla domande che lo segue.\n"
+"Non digitare le virgolette circostanti al comando."
+
+# File: spd-list, line: 11
+msgid "\"spd-list\" usage"
+msgstr "Utilizzo di \"spd-list\""
+
+# File: spd-list, line: 12
+msgid "\"spd-list -s\" available synthesizers?"
+msgstr "Sintetizzatori \"spd-list -s\" disponibili?"
+
+# File: spd-list, line: 13
+msgid "\"spd-list -l\" available languages codes?"
+msgstr "Codici linguistici \"spd-list -l\" disponibili?"
+
+# File: spd-list, line: 14
+msgid ""
+"\"spd-list -ls\" <synthesizer> languages available for this synthesizer?"
+msgstr ""
+"Lingue \"spd-list -ls\" <synthesizer> disponibili per questo sintetizzatore?"
+
+# File: spd-list, line: 15
+msgid ""
+"\"spd-list -sl\" <language code> synthesizers providing voices in this "
+"language?"
+msgstr ""
+"Sintetizzatori \"spd-list -sl\" <language code> che forniscono voci in "
+"questa lingua?"
+
+# File: spd-list, line: 16
+msgid ""
+"The language code has most often two characters, like 'en' 'es' or 'fr'."
+msgstr ""
+"Il codice della lingua contiene spesso due caratteri, come 'it', 'en' o 'es'."
+
+# File: spd-list, line: 21
+# File: spd-list, line: 54
+# File: spd-list, line: 101
+msgid "is not a valid command."
+msgstr "non è un comando valido."
+
+# File: spd-list, line: 31
+msgid "Installed synthesizers:"
+msgstr "Sintetizzatori installati:"
+
+# File: spd-list, line: 47
+msgid "Available languages: "
+msgstr "Lingue disponibili: "
+
+# File: spd-list, line: 62
+msgid "is not the name of an available synthesizer"
+msgstr "non è il nome di un sintetizzatore disponibile"
+
+# File: spd-list, line: 71
+msgid "No information available about languages for "
+msgstr "Nessuna informazione disponibile sulle lingue per "
+
+# File: spd-list, line: 74
+msgid "Available languages codes for "
+msgstr "Codici linguistici disponibili per "
+
+# File: spd-list, line: 91
+msgid "No installed synthesizer provides the language "
+msgstr "Nessun sintetizzatore installato fornisce la lingua "
+
+# File: spd-list, line: 94
+msgid "The language "
+msgstr "La lingua "
+
+# File: spd-list, line: 96
+msgid "is provided by: "
+msgstr "è forito da: "
+
+# File: orca-on, line: 5
+msgid "Start a graphical environment as root with speech is not advisable."
+msgstr "Avviare un ambiente grafico come root con voce, è sconsigliato."
+
+# File: orca-on, line: 35
+msgid "Orca has been enabled for you."
+msgstr "Orca è stato abilitato per te."
+
+# File: plank-off, line: 8
+# File: plank-on, line: 8
+msgid "You need to install plank-reloaded first."
+msgstr ""
+
+# File: plank-off, line: 19
+msgid "plank has been disabled."
+msgstr ""
+
+# File: plank-off, line: 20
+msgid "To enable it type plank-on"
+msgstr ""
+
+# File: list_boot_entries, line: 10
+msgid "Please run this command as root."
+msgstr "Sei pregato di eseguire questo comando come root."
+
+# File: list_boot_entries, line: 14
+msgid "The file /boot/grub/grub.cfg does not exist."
+msgstr "Il file /boot/grub/grub.cfg non esiste."
+
+# File: list_boot_entries, line: 15
+msgid "Prior to runninng this command you should install grub and run either:"
+msgstr ""
+"Prima di eseguire questo comando, dovresti installare grup ed eseguire:"
+
+# File: list_boot_entries, line: 17
+msgid "or if this command does not exist:"
+msgstr "o se questo comando non esiste:"
+
+# File: list_boot_entries, line: 35
+msgid "After booting, the boot menu will be displayed as above."
+msgstr "Dopo l'avvio, il menu d'avvio sarà mostrato come sopra."
+
+# File: list_boot_entries, line: 38
+msgid ""
+"To navigate in the menu you will use the down and up arrow keys, then\n"
+"press Enter to use the selected boot entry."
+msgstr ""
+"Per navigare nel menu, utilizzerai i tasti freccia giù e su, poi, premerai "
+"Invio per utilizzare la voce d'avvio selezionata."
+
+# File: list_boot_entries, line: 41
+msgid ""
+"To display the boot entries inside a submenu, select it then press Enter."
+msgstr ""
+
+# File: list_boot_entries, line: 43
+msgid "To boot directly the most recent snapshot (if any), just press 1."
+msgstr ""
+"Per avviare direttamente l'istantanea più recente (se presente), basta "
+"premere 1."
+
+# File: list_boot_entries, line: 49
+# File: list_boot_entries, line: 56
+# File: list_boot_entries, line: 63
+msgid "Press q quit this display."
+msgstr "Premi 1 per uscire da questa schermata."
+
+# File: speakup-save, line: 8
+# File: speakup-save, line: 14
+msgid "speakup being not in use, there is no setting to save."
+msgstr ""
+"Poiché speakup non è in utilizzo, non è presente alcuna impostazione da "
+"salvare."
+
+# File: speakup-save, line: 26
+msgid "espeakup and speechd-up are both running, not saving settings."
+msgstr ""
+"espeakup e speechd-up sono entrambe in esecuzione, non salvando le "
+"impostazioni."
+
+# File: speakup-save, line: 30
+msgid "neither espeakup nor speechd-up is running, not saving settings."
+msgstr ""
+"né espeakup né speechd-up sono in esecuzione, non salvando le impostazioni."
+
+# File: speakup-save, line: 51
+msgid "Current speakup settings have been saved in "
+msgstr "Le impostazioni di Speakup correnti sono state salvate in "
+
+#
+# File: display-desktop, line: 4
+# File: elsewhere/display-desktop, line: 4
+msgid "Please run 'display-desktop' as regular user."
+msgstr ""
+
+#
+# File: display-desktop, line: 9
+# File: elsewhere/hide-desktop, line: 9
+# File: elsewhere/display-desktop, line: 9
+msgid "Usage: display-desktop <desktop>"
+msgstr ""
+
+#
+# File: display-desktop, line: 11
+# File: elsewhere/display-desktop, line: 11
+msgid ""
+"This program displays menu entries specific to the selected desktop,\n"
+"if installed, when using another one."
+msgstr ""
+
+#
+# File: display-desktop, line: 13
+# File: elsewhere/hide-desktop, line: 15
+# File: elsewhere/display-desktop, line: 13
+msgid "List of desktops:"
+msgstr ""
+
+#
+# File: display-desktop, line: 17
+# File: elsewhere/display-desktop, line: 17
+msgid ""
+"If you choose 'all' the menu entries for any installed desktop will be \n"
+"displayed in other ones."
+msgstr ""
+
+#
+# File: display-desktop, line: 20
+# File: elsewhere/display-desktop, line: 20
+msgid "This can be reverted with the command hide-desktop."
+msgstr ""
+
+#
+# File: display-desktop, line: 38
+# File: display-desktop, line: 42
+# File: elsewhere/display-desktop, line: 38
+# File: elsewhere/display-desktop, line: 42
+msgid "The menus will be modified at next login."
+msgstr ""
+
+#
+# File: display-desktop, line: 45
+# File: elsewhere/hide-desktop, line: 47
+# File: elsewhere/display-desktop, line: 45
+msgid "is not a listed session."
+msgstr ""
+
+# File: list-espeak-ng-voices, line: 14
+# File: list-espeak-ng-voices, line: 44
+msgid ""
+"To use one of theses voices with espeakup, set it in /etc/espeakup.conf."
+msgstr ""
+"Per utilizzare una di queste voci con espeakup, impostale in /etc/"
+"espeakup.conf."
+
+# File: list-espeak-ng-voices, line: 15
+# File: list-espeak-ng-voices, line: 45
+# File: list-espeak-ng-voices, line: 64
+msgid "For instance, to use the voice: "
+msgstr "Ad esempio, per utilizzare la voce: "
+
+# File: list-espeak-ng-voices, line: 17
+# File: list-espeak-ng-voices, line: 47
+msgid "write:"
+msgstr "scrivi:"
+
+# File: list-espeak-ng-voices, line: 19
+# File: list-espeak-ng-voices, line: 49
+# File: list-espeak-ng-voices, line: 71
+msgid "in /etc/espeakup.conf."
+msgstr "in /etc/espeakup.conf."
+
+# File: list-espeak-ng-voices, line: 21
+msgid "Do you want to list also the mbrola voices? [y/N]"
+msgstr "Desideri elencare anche le voci mbrola? [y/N]"
+
+# File: list-espeak-ng-voices, line: 40
+msgid "Installed mbrola voices:"
+msgstr "Voci mbrola installate:"
+
+# File: list-espeak-ng-voices, line: 51
+# File: list-espeak-ng-voices, line: 63
+msgid "Other mbrola voices could be used if installed."
+msgstr "Se installate, potrebbero essere utilizzate altre voci di mbrola."
+
+# File: list-espeak-ng-voices, line: 52
+msgid "Do you want to display them? [Y/n] "
+msgstr "Desideri mostrarle? [Y/n] "
+
+# File: list-espeak-ng-voices, line: 59
+msgid "Not Installed mbrola voices:"
+msgstr "Voci mbrola non installate:"
+
+# File: list-espeak-ng-voices, line: 66
+msgid "type as root:"
+msgstr "digita come root:"
+
+# File: list-espeak-ng-voices, line: 69
+msgid "then write:"
+msgstr "poi scrivi:"
+
+#
+# File: elsewhere/wrapupgradepkg, line: 173
+msgid ""
+"It seems that you didn't install grub in Slint. If you installed it from\n"
+"another distribution you should now run update-grub from this other\n"
+"distribution, else Slint won't boot from the grub menu. If you used\n"
+"another boot manager that grub we suggest that you install grub now."
+msgstr ""
+
+#
+# File: elsewhere/wrapupgradepkg, line: 179
+msgid "Updating GRUB..."
+msgstr ""
+
+#
+# File: elsewhere/hide-desktop, line: 4
+msgid "Please run 'hide-desktop' as regular user."
+msgstr ""
+
+#
+# File: elsewhere/hide-desktop, line: 11
+msgid ""
+"This program hide most menu entries specific to the selected desktop,\n"
+"if installed, when running another one. Corresponding applications will\n"
+"stay available in all other desktops typing commands from a terminal or\n"
+"through a \"run...\" dialog (Alt+F2)."
+msgstr ""
+
+#
+# File: elsewhere/hide-desktop, line: 19
+msgid ""
+"If you choose all the menu entries for any installed desktop will be\n"
+"hidden from all others."
+msgstr ""
+
+#
+# File: elsewhere/hide-desktop, line: 22
+msgid "This can be reverted with the command display-desktop."
+msgstr ""
+
+#
+# File: elsewhere/hide-desktop, line: 40
+# File: elsewhere/hide-desktop, line: 44
+msgid "The menus will be modified at next boot."
+msgstr ""
+
+# File: rescuebootstick, line: 18
+msgid "Do you want to make a rescue boot stick of an USB flash drive? "
+msgstr ""
+"Desideri rendere un'unità flash USB, una chiavetta d'avvio di sicurezza? "
+
+# File: rescuebootstick, line: 20
+msgid "Please type yes or no: "
+msgstr "Sei pregato di digitare yes o no: "
+
+# File: rescuebootstick, line: 30
+msgid "Plug in the USB boot stick, then press Enter."
+msgstr "Collega la chiavetta d'avvio USB, poi, premi Invio."
+
+# File: rescuebootstick, line: 43
+msgid "We didn't find a newly inserted USB flash drive."
+msgstr "Non abbiamo trovato alcuna unità flash USB inserita di recente."
+
+# File: rescuebootstick, line: 44
+msgid "Maybe it was already inserted?"
+msgstr "Forse è già stata inserita?"
+
+# File: rescuebootstick, line: 46
+msgid "If you want to try again remove it then type yes, else type no: "
+msgstr ""
+"Se desideri riprovare, rimuovila, poi digita 'yes', altrimenti, digita 'no': "
+
+# File: rescuebootstick, line: 63
+msgid "This drive will be used as rescue boot stick."
+msgstr "Questa unità sarà utilizzata come una chiavetta di avvio di sicurezza."
+
+# File: rescuebootstick, line: 65
+msgid "If you accept all data currently stored on it will be lost!"
+msgstr "Se accetti, tutti i dati correntemente memorizzati andranno persi!"
+
+# File: rescuebootstick, line: 66
+msgid ""
+"You will confirm that want to use this one, choose another one or give up."
+msgstr ""
+"Confermerai se desideri utilizzare questa, sceglierne un'altra o lasciar "
+"perdere."
+
+# File: rescuebootstick, line: 68
+msgid "Type yes to use it, no to try another one or q to give up: "
+msgstr ""
+"Digità 'yes' per utilizzarla, 'no' per provarne un'altra o 'q' per lasciar "
+"perdere: "
+
+# File: rescuebootstick, line: 72
+msgid "Remove this USB flash drive, then press Enter: "
+msgstr "Rimuovi quest'unità flash USB, poi premi Invio: "
+
+# File: rescuebootstick, line: 80
+msgid "Several newly inserted drives have been detected!"
+msgstr "Sono state rilevate numerose unità appena inserite!"
+
+# File: rescuebootstick, line: 81
+msgid "No rescue boot disk can be made now."
+msgstr "Impossibile creare alcun disco di avvio di sicurezza, ora."
+
+# File: rescuebootstick, line: 82
+msgid "Press Enter to continue."
+msgstr "Premi Invio per continuare."
+
+# File: rescuebootstick, line: 88
+msgid "Please wait while we prepare the booting equipment..."
+msgstr ""
+"Sei pregato di attendere mentre prepariamo l'equipaggiamento d'avvio..."
+
+# File: rescuebootstick, line: 97
+msgid "Writing the booting equipment on the stick..."
+msgstr "Scrittura dell'equipaggiamento di avvio sulla chiavetta..."
+
+# File: rescuebootstick, line: 105
+msgid "Done. You may now remove the rescue boot stick."
+msgstr "Fatto. Ora, puoi rimuovere la chiavetta di avvio di sicurezza."
+
 # File: switch-on, line: 27
 msgid "This script allows to enable:"
 msgstr "Questo script consente di abilitare:"
 
 # File: switch-on, line: 61
-msgid "emacspeak is enabled and speechd-el is disabled, as they are mutually exclusive."
-msgstr "emacspeak è abilitato e speechd-el è disabilitato, essendo mutualmente esclusivi."
+msgid ""
+"emacspeak is enabled and speechd-el is disabled, as they are mutually "
+"exclusive."
+msgstr ""
+"emacspeak è abilitato e speechd-el è disabilitato, essendo mutualmente "
+"esclusivi."
 
 # File: switch-on, line: 67
 msgid "Do you want to use a voxin voice with emacspeak? [Y/n] "
 msgstr "Desideri usare una voce voxin con emacspeak? [Y/n] "
 
 # File: switch-on, line: 98
-msgid "speechd-el is enabled and emacspeak is disabled, as they are mutually exclusive."
-msgstr "speechd-el è abilitato ed emacspeak è disabilitato, essendo mutualmente esclusivi."
+msgid ""
+"speechd-el is enabled and emacspeak is disabled, as they are mutually "
+"exclusive."
+msgstr ""
+"speechd-el è abilitato ed emacspeak è disabilitato, essendo mutualmente "
+"esclusivi."
 
+# File: plank-on, line: 19
+msgid "plank has been enabled."
+msgstr ""
+
+# File: plank-on, line: 20
+msgid "To disable it type plank-off"
+msgstr ""
+
+# File: session-chooser, line: 16
+msgid "Running a graphical session as root is not allowed."
+msgstr "Eseguire una sessione grafica come di root non è consentito."
+
+# File: session-chooser, line: 28
+msgid "Your default session is not set."
+msgstr "La tua sessione predefinita non è impostata."
+
+# File: session-chooser, line: 30
+msgid "Your session is currently set to"
+msgstr "La tua sessione è correntemente impostata a"
+
+# File: session-chooser, line: 36
+msgid "Usage: session-chooser <desktop session>"
+msgstr "Utilizzo: session-chooser <desktop session>"
+
+# File: session-chooser, line: 37
+msgid "Available desktop sessions:"
+msgstr "Sessioni desktop disponibili:"
+
+# File: session-chooser, line: 46
+#, sh-format
+msgid "The session $session is not available"
+msgstr ""
+
+# File: session-chooser, line: 68
+#, sh-format
+msgid "Your default session has been set to"
+msgstr "La tua sessione predefinita è stata impostata a"
