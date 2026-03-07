@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: slint\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-07-22 19:05+0200\n"
+"POT-Creation-Date: 2025-06-27 20:11+0200\n"
 "PO-Revision-Date: 2025-08-06 18:59\n"
 "Last-Translator: \n"
 "Language-Team: Dutch\n"
@@ -19,41 +19,57 @@ msgstr ""
 
 # File: functions, line: 70
 #, sh-format
-msgid "There don't seem to be any partitions on this machine\n"
-"of type Linux and size at least ${GCOUNT}G. You need one to install Linux.\n\n"
+msgid ""
+"There don't seem to be any partitions on this machine\n"
+"of type Linux and size at least ${GCOUNT}G. You need one to install Linux.\n"
+"\n"
 "For more information, choose 'doc' from the menu."
-msgstr "Het lijkt er op dat er geen Linux-partitie van minimaal ${GCOUNT}G op\n"
-"deze machine aanwezig is. Deze is vereist om Linux te kunnen installeren.\n\n"
+msgstr ""
+"Het lijkt er op dat er geen Linux-partitie van minimaal ${GCOUNT}G op\n"
+"deze machine aanwezig is. Deze is vereist om Linux te kunnen installeren.\n"
+"\n"
 "Kies voor meer informatie 'doc' in het menu."
 
 # File: functions, line: 74
-msgid "This machine booted in EFI mode but no big enough EFI System Partition found.\n\n"
+msgid ""
+"This machine booted in EFI mode but no big enough EFI System Partition "
+"found.\n"
+"\n"
 "For more information. choose 'doc' from the menu."
-msgstr "Deze machine is opgestart in EFI modus maar er werd geen in\n"
-"omvang toereikende EFI System Partition gevonden.\n\n"
+msgstr ""
+"Deze machine is opgestart in EFI modus maar er werd geen in\n"
+"omvang toereikende EFI System Partition gevonden.\n"
+"\n"
 "Typ 'doc' in het menu voor meer informatie."
 
 # File: functions, line: 77
-msgid "If the root partition is in a drive with a GPT, GRUB needs a BIOS boot\n"
+msgid ""
+"If the root partition is in a drive with a GPT, GRUB needs a BIOS boot\n"
 "partition on the same drive, of size at least 3M. We didn't find such a\n"
 "configuration."
-msgstr "Als de root-partitie zich bevindt op een schijf met een GPT heeft GRUB\n"
+msgstr ""
+"Als de root-partitie zich bevindt op een schijf met een GPT heeft GRUB\n"
 "een BIOS boot-partitie op dezelfde schijf nodig van minimaal 3M.\n"
 "We hebben die niet kunnen vinden."
 
 # File: functions, line: 80
 #, sh-format
-msgid "We didn't find a drive of size at least ${GCOUNT}G and no mounted\n"
+msgid ""
+"We didn't find a drive of size at least ${GCOUNT}G and no mounted\n"
 "partition, so the automatic partitioning is not possible."
-msgstr "We hebben geen schijf gevonden met een minimale grootte van ${GCOUNT}G\n"
+msgstr ""
+"We hebben geen schijf gevonden met een minimale grootte van ${GCOUNT}G\n"
 "en ook geen aangekoppelde partitie waardoor automatisch partitioneren\n"
 "niet mogelijk is."
 
 # File: functions, line: 82
-msgid "The machine booted in EFI mode but we did not find a potential root partition\n"
+msgid ""
+"The machine booted in EFI mode but we did not find a potential root "
+"partition\n"
 "with an EFI system partition on the same drive so the manual partitioning\n"
 "mode is not possible."
-msgstr "De machine is opgestart in EFI-modus maar we hebben geen beschikbare\n"
+msgstr ""
+"De machine is opgestart in EFI-modus maar we hebben geen beschikbare\n"
 "root-partitie met een EFI systeem-partitie op dezelfde schijf gevonden\n"
 "zodat handmatig partitioneren niet mogelijk is."
 
@@ -62,35 +78,46 @@ msgid "Press Enter to go back to the menu "
 msgstr "Druk op Enter om naar het menu terug te keren "
 
 # File: functions, line: 104
-msgid "Welcome back to the menu of the Slint installer.\n\n"
-"You may now type (without the quotes):\n\n"
+msgid ""
+"Welcome back to the menu of the Slint installer.\n"
+"\n"
+"You may now type (without the quotes):\n"
+"\n"
 "'doc' to know the features and usage of the installer.\n"
-"'start' to start the installation.\n\n"
+"'start' to start the installation.\n"
+"\n"
 "The installer can prepare the drive where Slint will be installed,\n"
 "creating the the needed partitions. If you prefer you can do it yourself\n"
 "using command line utilities available in the installer, then type 'start'\n"
 "when done. You can also leave the installer and use a tool like gparted\n"
-"to do that then start the installer again.\n\n"
+"to do that then start the installer again.\n"
+"\n"
 "We recommend that you type 'doc' first in this case, or if you want to\n"
 "encrypt the root Slint partition.\n"
 "When you finish reading this menu will be displayed again."
-msgstr "Welkom terug bij het Slint installatieprogramma!\n\n"
-"Typ nu (zonder aanhalingstekens):\n\n"
+msgstr ""
+"Welkom terug bij het Slint installatieprogramma!\n"
+"\n"
+"Typ nu (zonder aanhalingstekens):\n"
+"\n"
 "'doc' om de mogelijkheden en het gebruik van het installatieprogramma\n"
 "te leren kennen.\n"
-"'start' om het installatieprogramma te starten.\n\n"
+"'start' om het installatieprogramma te starten.\n"
+"\n"
 "Het installatieprogramma kan de schijf waarop Slint wordt geïnstalleerd\n"
 "voorbereiden door het maken van de benodigde partities. Je kunt dat ook\n"
 "handmatig zelf doen met behulp van de aanwezige hulpprogramma's waarna\n"
 "je 'start' typt als je hiermee klaar bent.\n"
 "Je kunt ook het installatieprogramma verlaten en een programma zoals\n"
-"gparted gebruiken en daarna het installatieprogramma opnieuw starten.\n\n"
-"In dat geval of als je de schijf wilt versleutelen adviseren we 'doc' te typen en de\n"
+"gparted gebruiken en daarna het installatieprogramma opnieuw starten.\n"
+"\n"
+"In dat geval of als je de schijf wilt versleutelen adviseren we 'doc' te "
+"typen en de\n"
 "documentatie te lezen waarna je met q weer terugkeert naar het hoofdmenu."
 
-# File: functions, line: 151
-#, sh-format
-msgid "Installation of $thispackage failed for this reason:"
+#
+# File: functions, line: 150
+msgid "Installation of $1 failed for this reason:"
 msgstr ""
 
 # File: functions, line: 154
@@ -99,13 +126,18 @@ msgstr "Daarom is het niet mogelijk Slint te installeren."
 
 # File: functions, line: 160
 #. We are called by welcome
-msgid "In manual partitioning mode you partition and format the drive\n"
-"where you want to install Slint to your liking, using utilities it includes.\n"
+msgid ""
+"In manual partitioning mode you partition and format the drive\n"
+"where you want to install Slint to your liking, using utilities it "
+"includes.\n"
 "This gives you more choices of partitions layout and file systems but needs\n"
 "to be acquainted to Linux and the command line (but you may also have used\n"
-"a tool like gparted live before starting the installer, or from another system)."
-msgstr "In handmatige partitioneringsmodus partitioneer en formatteer je naar\n"
-"eigen inzicht zelf de schijf waarop je Slint wilt installeren met behulp van\n"
+"a tool like gparted live before starting the installer, or from another "
+"system)."
+msgstr ""
+"In handmatige partitioneringsmodus partitioneer en formatteer je naar\n"
+"eigen inzicht zelf de schijf waarop je Slint wilt installeren met behulp "
+"van\n"
 "de beschikbare hulpprogramma's. Dit geeft je meer vrijheid bij het maken\n"
 "van partities en bestandssystemen maar vereist dat je vertrouwd bent met\n"
 "Linux en de opdrachtregel.\n"
@@ -113,15 +145,19 @@ msgstr "In handmatige partitioneringsmodus partitioneer en formatteer je naar\n"
 "installatieprogramma, eventueel vanaf een ander systeem, start."
 
 # File: functions, line: 166
-msgid "In auto mode the installer do it for you, but chooses the\n"
+msgid ""
+"In auto mode the installer do it for you, but chooses the\n"
 "partition layout and the file system."
-msgstr "In automatische modus doet het installatieprogramma dit voor je\n"
+msgstr ""
+"In automatische modus doet het installatieprogramma dit voor je\n"
 "en bepaalt dan ook de partitie lay-out en het bestandssysteem."
 
 # File: functions, line: 169
-msgid "In both modes you will be given a chance to indicate existing\n"
+msgid ""
+"In both modes you will be given a chance to indicate existing\n"
 "partitions (not needed by Slint) that you want to access from Slint."
-msgstr "In beide modi krijg je de kans om bestaande partities\n"
+msgstr ""
+"In beide modi krijg je de kans om bestaande partities\n"
 "(buiten die benodigd zijn voor Slint) aan te geven die je vanuit Slint\n"
 "wilt kunnen benaderen."
 
@@ -138,89 +174,120 @@ msgstr "Druk Enter om door te gaan"
 # File: functions, line: 176
 #. We are called by setotherlinux or addpartition or setmountpoint
 #, sh-format
-msgid "These directories should not be mounted on separate partitions:\n"
+msgid ""
+"These directories should not be mounted on separate partitions:\n"
 "$RESERVED\n"
-"or use arbitrary directory names, for instance to mount other Linux systems.\n"
-msgstr "Deze directories mogen niet worden aangekoppeld op aparte partitie:\n"
+"or use arbitrary directory names, for instance to mount other Linux "
+"systems.\n"
+msgstr ""
+"Deze directories mogen niet worden aangekoppeld op aparte partitie:\n"
 "$RESERVED\n"
 "of willekeurige directory-namen gebruiken om bijvoorbeeld\n"
 "andere Linux systemen op aan te koppelen.\n"
 
 # File: functions, line: 186
 #, sh-format
-msgid "You may dedicate all the space available on the drive (${ARG2}G) to the root\n"
-"Slint partition, or make this partition smaller (at least ${ARG1}G) to reserve\n"
-"some space for a future use, like setting up a partition shared across OS or\n"
-"installing later another OS alongside Slint.\n\n"
-"To dedicate all the available space to the root Slint partition, set its size to\n"
+msgid ""
+"You may dedicate all the space available on the drive (${ARG2}G) to the "
+"root\n"
+"Slint partition, or make this partition smaller (at least ${ARG1}G) to "
+"reserve\n"
+"some space for a future use, like setting up a partition shared across OS "
+"or\n"
+"installing later another OS alongside Slint.\n"
+"\n"
+"To dedicate all the available space to the root Slint partition, set its "
+"size to\n"
 "${ARG2}G."
-msgstr "Je kunt alle beschikbare ruimte (${ARG2}G) op de schijf toewijzen aan\n"
+msgstr ""
+"Je kunt alle beschikbare ruimte (${ARG2}G) op de schijf toewijzen aan\n"
 "de Slint root-partitie of deze partitie verkleinen (tot minimaal ${ARG1}G)\n"
 "om schijfruimte over te houden voor toekomstig gebruik zoals een partitie\n"
 "die gedeeld wordt door meerdere OS'en of om naast Slint een ander systeem\n"
-"op te installeren.\n\n"
+"op te installeren.\n"
+"\n"
 "Om alle beschikbare ruimte toe te wijzen aan de Slint root-partitie geef je\n"
 "een grootte op van ${ARG2}G."
 
 # File: functions, line: 196
-msgid "brtfs is the most advanced and flexible linux file system, offering\n"
+msgid ""
+"brtfs is the most advanced and flexible linux file system, offering\n"
 "snapshots, subvolumes support, online check and repair, RAID. Using these\n"
 "features needs some learning.\n"
 "ex4 is the most common Linux file system and is very reliable.\n"
-"xfs can be preferred to ext if you have very large storage requirements with\n"
+"xfs can be preferred to ext if you have very large storage requirements "
+"with\n"
 "large files"
-msgstr "btrfs is het meest geavanceerde en flexibele linux bestandssysteem en\n"
+msgstr ""
+"btrfs is het meest geavanceerde en flexibele linux bestandssysteem en\n"
 "ondersteund snapshots, subvolumes, online controle en reparatie\n"
 "en RAID. Het gebruik van deze features vereist wel specifieke kennis.\n"
-"ext4 is het meest gebruikelijke Linux bestandssysteem en is zeer betrouwbaar.\n"
+"ext4 is het meest gebruikelijke Linux bestandssysteem en is zeer "
+"betrouwbaar.\n"
 "xfs verdient de voorkeur bij grote opslagvolumes met grote bestanden"
 
 # File: functions, line: 205
-msgid "Encrypt a drive prevents theft of the data it contains in case of loss\n"
+msgid ""
+"Encrypt a drive prevents theft of the data it contains in case of loss\n"
 "or theft of the drive itself or of the machine where it is installed.\n"
-"If you decide to encrypt it, you will need to type a so called \"passphrase\"\n"
+"If you decide to encrypt it, you will need to type a so called "
+"\"passphrase\"\n"
 "to unlock it every time you boot Slint.\n"
 "Be aware that if you forget the passphrase all data in the drive will be\n"
 "irrecoverably lost! So write it down carefully on a safe place.\n"
 "We will ask you to type the passphrase later using a \"us\" keyboard map."
-msgstr "Het versleutelen van een schijf voorkomt diefstal van de gegevens die er\n"
-"op staan in geval van verlies of diefstal van de schijf zelf of van de machine\n"
-"waar deze in is geïnstalleerd. Als je besluit het station te versleutelen, moet\n"
+msgstr ""
+"Het versleutelen van een schijf voorkomt diefstal van de gegevens die er\n"
+"op staan in geval van verlies of diefstal van de schijf zelf of van de "
+"machine\n"
+"waar deze in is geïnstalleerd. Als je besluit het station te versleutelen, "
+"moet\n"
 "je elke keer als je Slint opstart een wachtwoordzin invoeren om het systeem\n"
 "te ontgrendelen.\n"
-"Wees je ervan bewust dat als je de wachtwoordzin vergeet alle gegevens in het\n"
-"station verloren zullen gaan! Schrijf deze dus zorgvuldig op en bewaar hem op\n"
+"Wees je ervan bewust dat als je de wachtwoordzin vergeet alle gegevens in "
+"het\n"
+"station verloren zullen gaan! Schrijf deze dus zorgvuldig op en bewaar hem "
+"op\n"
 "een veilige plaats.\n"
 "We vragen je nu een wachtwoordzin in te voeren met een \"VS\"-toetsenbord."
 
 # File: functions, line: 214
 #, sh-format
-msgid "\n"
+msgid ""
+"\n"
 "As you are currently using a \"$KEYMAP\" keyboard map, we will spell each\n"
-"character of the passphrase you type, which may differ from the one engraved\n"
+"character of the passphrase you type, which may differ from the one "
+"engraved\n"
 "on the keyboard key.\n"
-msgstr "\n"
+msgstr ""
+"\n"
 "Omdat je momenteel een \"$KEYMAP\" toetsenbord gebruikt, zullen we elk\n"
-"karakter van de wachtwoordzin dat je invoert spellen omdat die kan verschillen\n"
+"karakter van de wachtwoordzin dat je invoert spellen omdat die kan "
+"verschillen\n"
 "van het op de toets weergegeven karakter.\n"
 
 # File: functions, line: 224
-msgid "The passphrase should have at least 8 characters. Only ASCII printable\n"
+msgid ""
+"The passphrase should have at least 8 characters. Only ASCII printable\n"
 "characters are allowed. This includes non accented lower case and capital\n"
 "letters, digits from 0 to 9, space and following punctuation characters:"
-msgstr "De wachtwoordzin moet uit ten minste 8 tekens bestaan.\n"
+msgstr ""
+"De wachtwoordzin moet uit ten minste 8 tekens bestaan.\n"
 "Alleen ASCII afdrukbare tekens zijn toegestaan.\n"
 "Dit omvat niet-geaccentueerde kleine letters en hoofdletters,\n"
 "cijfers van 0 tot en met 9, spaties en volgende leestekens:"
 
 # File: functions, line: 232
-msgid "If you choose C (Console) Slint will start in text mode, in a console\n"
-"where you type commands at the prompt. It will first ask your login name then\n"
+msgid ""
+"If you choose C (Console) Slint will start in text mode, in a console\n"
+"where you type commands at the prompt. It will first ask your login name "
+"then\n"
 "your password. After that you can type commands or start a graphical\n"
 "environment just typing: 'startx' without the quotes.\n"
 "If instead you choose G (Graphical) you will type your login name then your\n"
 "password in a window, then the graphical environment will be displayed."
-msgstr "Als je kiest voor c (Console) wordt Slint in tekstmodus gestart waarbij\n"
+msgstr ""
+"Als je kiest voor c (Console) wordt Slint in tekstmodus gestart waarbij\n"
 "je in een console opdrachten invoert bij de cursor. Er zal eerst om je\n"
 "inlognaam worden gevraagd en vervolgens om je wachtwoord. Daarna kun je\n"
 "opdrachten invoeren of een grafische omgeving starten.\n"
@@ -229,16 +296,20 @@ msgstr "Als je kiest voor c (Console) wordt Slint in tekstmodus gestart waarbij\
 "je inlognaam en wachtwoord in waarna je in de grafische omgeving belandt."
 
 # File: functions, line: 242
-msgid "In the links web browser you navigate with the keyboard:\n"
+msgid ""
+"In the links web browser you navigate with the keyboard:\n"
 "To go to the next or previous fields press the up or down arrow keys\n"
 "To quit press q then confirm pressing Enter\n"
 "To display the key bindings press F1\n"
 "to display the menu press Esc then navigate with the arrow keys"
-msgstr "In de links webbrowser navigeer je met het toetsenbord:\n"
-"Met de pijltjestoetsen omhoog en omlaag spring je naar het volgende of vorige veld\n"
+msgstr ""
+"In de links webbrowser navigeer je met het toetsenbord:\n"
+"Met de pijltjestoetsen omhoog en omlaag spring je naar het volgende of "
+"vorige veld\n"
 "Met het indrukken van de q toets en dan Enter verlaat je het programma\n"
 "F1 toont de sneltoetsen\n"
-"Om het menu weer te geven druk je Esc waarna je met de pijltjestoetsen navigeert"
+"Om het menu weer te geven druk je Esc waarna je met de pijltjestoetsen "
+"navigeert"
 
 # File: functions, line: 248
 msgid "Press Enter to continue."
@@ -246,18 +317,25 @@ msgstr "Druk Enter om door te gaan."
 
 # File: functions, line: 331
 #, sh-format
-msgid "Please choose mount point for $NAME.\n"
-"Use only lower case letters and do not choose a directory name reserved in Linux\n"
+msgid ""
+"Please choose mount point for $NAME.\n"
+"Use only lower case letters and do not choose a directory name reserved in "
+"Linux\n"
 "or in other OS from which this partition will be accessed."
-msgstr "Kies het aankoppelpunt voor $NAME.\n"
+msgstr ""
+"Kies het aankoppelpunt voor $NAME.\n"
 "Gebruik alleen kleine letters en kies geen door Linux of een ander systeem\n"
 "gereserveerde directory-naam vanwaar deze partitie kan worden benaderd."
 
 # File: functions, line: 337
-msgid "Please choose a name for the new partition; like \"data\". Use only lower case\n"
-"letters and do not choose a reserved directory name in Linux or in other OS from\n"
+msgid ""
+"Please choose a name for the new partition; like \"data\". Use only lower "
+"case\n"
+"letters and do not choose a reserved directory name in Linux or in other OS "
+"from\n"
 "which this partition will be accessed."
-msgstr "Kies een naam voor de nieuwe partitie, zoals \"data\".\n"
+msgstr ""
+"Kies een naam voor de nieuwe partitie, zoals \"data\".\n"
 "Gebruik alleen kleine letters en kies geen in Linux of in een ander OS\n"
 "gereserveerde directorynaam vanwaar deze partitie kan worden benaderd."
 
@@ -280,8 +358,10 @@ msgid "This mount point is already in use."
 msgstr "Dit aankoppelpunt wordt al gebruikt."
 
 # File: functions, line: 373
-msgid "in \"auto\" mode a partition for /home should be located in another drive."
-msgstr "in \"auto\" modus moet de /home partitie zich op een andere schijf bevinden."
+msgid ""
+"in \"auto\" mode a partition for /home should be located in another drive."
+msgstr ""
+"in \"auto\" modus moet de /home partitie zich op een andere schijf bevinden."
 
 # File: functions, line: 375
 msgid "You will be allowed to select one later, already used or just created."
@@ -292,9 +372,11 @@ msgid "If it already contains data you will choose to keep or erase them."
 msgstr "Als deze al gegevens bevat kies je of je die wilt bewaren of wissen."
 
 # File: functions, line: 397
-msgid "Do you want to format this partition? If yes we will erase everything in it\n"
+msgid ""
+"Do you want to format this partition? If yes we will erase everything in it\n"
 "so all data it contains will be lost!"
-msgstr "Wil je deze partitie formatteren? Zo ja, wissen we deze volledig\n"
+msgstr ""
+"Wil je deze partitie formatteren? Zo ja, wissen we deze volledig\n"
 "waardoor alle gegevens die erin staan verloren zullen gaan!"
 
 # File: functions, line: 402
@@ -322,35 +404,45 @@ msgid "Type the file system type for $NAME or h for help: "
 msgstr "Typ het type bestandssysteem voor $NAME of h voor hulp: "
 
 # File: functions, line: 441
-msgid "No installation media found.\n"
+msgid ""
+"No installation media found.\n"
 "Please restart leaving it inserted or plugged in."
-msgstr "Geen installatiemedium gevonden.\n"
+msgstr ""
+"Geen installatiemedium gevonden.\n"
 "Plaats het medium en start opnieuw."
 
 # File: functions, line: 444
-msgid "But if the installation ISO is in some disk partition, mount this partition like this:\n"
+msgid ""
+"But if the installation ISO is in some disk partition, mount this partition "
+"like this:\n"
 "mount <partition /dev/something/> /floppy\n"
 "then type: mount <path to the ISO> /ISO\n"
 "then type start again."
-msgstr "Maar als de installatie ISO aanwezig in een schijfpartitie aanwezig is, koppel deze dan aan:\n"
+msgstr ""
+"Maar als de installatie ISO aanwezig in een schijfpartitie aanwezig is, "
+"koppel deze dan aan:\n"
 "mount <partition /dev/something/> /floppy\n"
 "type: mount <path to the ISO> /ISO\n"
 "en type opnieuw start."
 
 # File: functions, line: 455
 #, sh-format
-msgid "We could not mount the installer for this reason:\n"
+msgid ""
+"We could not mount the installer for this reason:\n"
 "$MOUNTSRCERROR"
-msgstr "We konden het installatieprogramma niet aankoppelen om\n"
+msgstr ""
+"We konden het installatieprogramma niet aankoppelen om\n"
 "de volgende reden:\n"
 "$MOUNTSRCERROR"
 
 # File: functions, line: 655
-msgid "The Slint installer proposes installation options and let you choose\n"
+msgid ""
+"The Slint installer proposes installation options and let you choose\n"
 "what you prefer, through question/answer dialogues, then it installs and\n"
 "configure Slint. After installation you may customize the system through\n"
 "simple commands listed in the included documentation."
-msgstr "Het Slint installatieprogramma stelt installatieopties voor en laat je\n"
+msgstr ""
+"Het Slint installatieprogramma stelt installatieopties voor en laat je\n"
 "keuzes maken via vraag- en antwoorddialogen waarna het Slint installeert en\n"
 "configureert. Na de installatie kun je het systeem aanpassen via\n"
 "eenvoudige commando's die in de documentatie worden beschreven."
@@ -360,14 +452,19 @@ msgid "You can chose between a manual or auto partitioning."
 msgstr "Je kunt kiezen tussen handmatige of automatische partitionering."
 
 # File: functions, line: 662
-msgid "If you prefer manual (custom) partitioning but did not do the partitioning yet,\n"
+msgid ""
+"If you prefer manual (custom) partitioning but did not do the partitioning "
+"yet,\n"
 "press q to quit now. You will type 'start' again when ready."
-msgstr "Als je liever handmatig (aangepast) wilt partitioneren maar dit nog niet hebt gedaan,\n"
+msgstr ""
+"Als je liever handmatig (aangepast) wilt partitioneren maar dit nog niet "
+"hebt gedaan,\n"
 "druk je q om nu te stoppen. Daarna typ je opnieuw 'start'."
 
 # File: functions, line: 667
 msgid "Press m for manual, a for auto, h for help or q to quit: "
-msgstr "Typ 'm' voor handmatig, 'a' voor automatisch, 'h' voor hulp\n"
+msgstr ""
+"Typ 'm' voor handmatig, 'a' voor automatisch, 'h' voor hulp\n"
 "of 'q' om te stoppen: "
 
 # File: functions, line: 672
@@ -387,7 +484,8 @@ msgstr "Slint kan op deze schijf worden geïnstalleerd:"
 # File: functions, line: 777
 # File: functions, line: 797
 msgid "To install Slint on this drive we need to wipe all data in it"
-msgstr "Om Slint op dit station te kunnen installeren moeten we alle hierop\n"
+msgstr ""
+"Om Slint op dit station te kunnen installeren moeten we alle hierop\n"
 "aanwezige gegevens wissen"
 
 # File: functions, line: 786
@@ -408,10 +506,12 @@ msgstr "Slint kan op deze schijf worden geïnstalleerd:"
 
 # File: functions, line: 837
 #, sh-format
-msgid "To dedicate $NAME, size ${SIZEG}G to Slint we need to delete all data\n"
+msgid ""
+"To dedicate $NAME, size ${SIZEG}G to Slint we need to delete all data\n"
 "stored on this drive, including existing OS case occurring.\n"
 "Here are its current partitions:"
-msgstr "Om $NAME met een omvang van ${SIZEG}G volledig aan Slint toe te\n"
+msgstr ""
+"Om $NAME met een omvang van ${SIZEG}G volledig aan Slint toe te\n"
 "wijzen moeten we alle gegevens die op deze schijf staan wissen inclusief\n"
 "het erop aanwezige besturingssysteem.\n"
 "Dit zijn de huidige partities:"
@@ -419,7 +519,8 @@ msgstr "Om $NAME met een omvang van ${SIZEG}G volledig aan Slint toe te\n"
 # File: functions, line: 845
 #, sh-format
 msgid "Do you want to delete all data on $NAME then install Slint on it?"
-msgstr "Wil je alle gegevens op $NAME verwijderen en hier Slint op installeren?"
+msgstr ""
+"Wil je alle gegevens op $NAME verwijderen en hier Slint op installeren?"
 
 # File: functions, line: 854
 msgid "Do you want to install Slint on it?"
@@ -427,12 +528,17 @@ msgstr "Wil je hier Slint op installeren?"
 
 # File: functions, line: 897
 #, sh-format
-msgid "You can dedicate all the available space: ${GAVAILABLE}G to Slint's root partition,\n"
+msgid ""
+"You can dedicate all the available space: ${GAVAILABLE}G to Slint's root "
+"partition,\n"
 "or keep part of it for another usage.\n"
-"The size of the Slint root partition should be between ${GCOUNT}G and ${GAVAILABLE}G."
-msgstr "Je kunt alle beschikbare ruimte van ${GAVAILABLE}G aan de Slint\n"
+"The size of the Slint root partition should be between ${GCOUNT}G and "
+"${GAVAILABLE}G."
+msgstr ""
+"Je kunt alle beschikbare ruimte van ${GAVAILABLE}G aan de Slint\n"
 "root-partitie toewijzen of een deel ervan apart houden voor ander gebruik.\n"
-"De omvang van de Slint root-partitie moet tussen ${GCOUNT}G en ${GAVAILABLE}G zijn."
+"De omvang van de Slint root-partitie moet tussen ${GCOUNT}G en ${GAVAILABLE}"
+"G zijn."
 
 # File: functions, line: 902
 msgid "Size of the Slint root partition (h for help): "
@@ -450,10 +556,14 @@ msgstr "$GROOTSIZE is geen getal tussen $GCOUNT en $GAVAILABLE."
 
 # File: functions, line: 973
 #, sh-format
-msgid "There remains ${GREMAINING}G of free space in $DRIVEPATH. You may allocate all\n"
-"or part of it to an additional partition. If you want an additional partition\n"
+msgid ""
+"There remains ${GREMAINING}G of free space in $DRIVEPATH. You may allocate "
+"all\n"
+"or part of it to an additional partition. If you want an additional "
+"partition\n"
 "type its size below (at most ${GREMAINING}G), else just press Enter."
-msgstr "Er blijft ${GREMAINING}G vrije ruimte over op $DRIVEPATH.\n"
+msgstr ""
+"Er blijft ${GREMAINING}G vrije ruimte over op $DRIVEPATH.\n"
 "Je kunt deze volledig of deels aan een aanvullende partitie toewijzen.\n"
 "Als je een aanvullende partitie wilt maken typ je hieronder de grootte\n"
 "hiervan (maximaal ${GREMAINING}G) of meteen Enter."
@@ -475,17 +585,21 @@ msgstr "Je hebt gekozen voor de \"handmatige\" partitioneringsmodus."
 
 # File: functions, line: 1051
 # File: functions, line: 1122
-msgid "We need to identify the root Slint partition, to be mounted as \"/\".\n"
+msgid ""
+"We need to identify the root Slint partition, to be mounted as \"/\".\n"
 "We will later format this partition, which will erase its content."
-msgstr "We moeten de Slint root-partitie bepalen die op \"/\" aangekoppeld\n"
+msgstr ""
+"We moeten de Slint root-partitie bepalen die op \"/\" aangekoppeld\n"
 "zal worden. Later zullen we deze partitie formatteren waarbij alle\n"
 "gegevens die er op aanwezig zijn gewist zullen worden."
 
 # File: functions, line: 1054
 #, sh-format
-msgid "We have found only one Linux partition big enough to install Slint:\n"
+msgid ""
+"We have found only one Linux partition big enough to install Slint:\n"
 "${ROOTNAME}, size ${GSIZE}G."
-msgstr "We hebben slechts één Linux partitie gevonden groot genoeg om\n"
+msgstr ""
+"We hebben slechts één Linux partitie gevonden groot genoeg om\n"
 "Slint op te kunnen installeren:\n"
 "${ROOTNAME}, grootte ${GSIZE}G."
 
@@ -513,30 +627,42 @@ msgid "$ANSWER is not a listed partition number."
 msgstr "$ANSWER is geen in de lijst opgenomen partitienummer."
 
 # File: functions, line: 1208
-msgid "You can associate a mount point to each partition listed below.\n"
+msgid ""
+"You can associate a mount point to each partition listed below.\n"
 "You will first select a partition typing its number, then its mount point.\n"
 "Type d when done, l to display the list again, or q to quit."
-msgstr "Je kunt aan elke partitie in de lijst hieronder een aankoppelpunt toewijzen.\n"
+msgstr ""
+"Je kunt aan elke partitie in de lijst hieronder een aankoppelpunt "
+"toewijzen.\n"
 "Selecteer hiervoor eerst de partitie door het typen van zijn nummer en\n"
 "vervolgens het gewenste aankoppelpunt.\n"
-"Typ d wanneer je klaar bent, l om de lijst nogmaals weer te geven of q om te stoppen."
+"Typ d wanneer je klaar bent, l om de lijst nogmaals weer te geven of q om te "
+"stoppen."
 
 # File: functions, line: 1218
 msgid "Partition number? (or l to display the list, d when done, q to quit): "
-msgstr "Partitienummer? (typ l om de lijst te tonen, d als je klaar bent of q om te stoppen): "
+msgstr ""
+"Partitienummer? (typ l om de lijst te tonen, d als je klaar bent of q om te "
+"stoppen): "
 
 # File: functions, line: 1263
-msgid "We will now list the partitions found on this machine with one of the file systems\n"
-"exfat, ntfs, vfat, used by Windows. You will now type the numbers of those you want\n"
+msgid ""
+"We will now list the partitions found on this machine with one of the file "
+"systems\n"
+"exfat, ntfs, vfat, used by Windows. You will now type the numbers of those "
+"you want\n"
 "to be automatically mounted at boot time, either read-only or read-write."
-msgstr "We tonen nu eerst de op deze machine gevonden partities met bestandssysteem\n"
+msgstr ""
+"We tonen nu eerst de op deze machine gevonden partities met bestandssysteem\n"
 "exfat, ntfs of vfat gebruikt door Windows. Typ de nummers van de partities\n"
 "waarvan je wilt dat ze bij het opstarten automatisch aangekoppeld worden,\n"
 "alleen-lezen dan wel lezen-schrijven."
 
 # File: functions, line: 1271
 msgid "Partition number? (l to display the list, d when done, h for help):"
-msgstr "Partitienummer? (typ l om de lijst te tonen, d als je klaar bent of h voor hulp):"
+msgstr ""
+"Partitienummer? (typ l om de lijst te tonen, d als je klaar bent of h voor "
+"hulp):"
 
 # File: functions, line: 1288
 #, sh-format
@@ -545,12 +671,17 @@ msgstr "$ANSWER is geen in de lijst opgenomen partitienummer"
 
 # File: functions, line: 1336
 #, sh-format
-msgid "The root Slint partition can be encrypted to prevent data\n"
+msgid ""
+"The root Slint partition can be encrypted to prevent data\n"
 "steal in case of loss or theft of the machine or the drive where Slint is\n"
-"installed. Then you will type a so-called \"passphrase\" to unlock the Slint\n"
+"installed. Then you will type a so-called \"passphrase\" to unlock the "
+"Slint\n"
 "partition, giving access to the boot menu. We will record this passphrase"
-msgstr "De Slint rootpartitie kan worden versleuteld om gegevensverlies te voorkomen\n"
-"in geval van verlies of diefstal van de schijf waarop Slint is geinstalleerd.\n"
+msgstr ""
+"De Slint rootpartitie kan worden versleuteld om gegevensverlies te "
+"voorkomen\n"
+"in geval van verlies of diefstal van de schijf waarop Slint is "
+"geinstalleerd.\n"
 "Je moet dan een zogenaamde \"wachtwoordzin\" typen wat je toegang geeft tot\n"
 "het opstartmenu om de Slint-partitie te ontgrendelen.\n"
 "We leggen nu deze wachtwoordzin vast"
@@ -565,26 +696,14 @@ msgstr " met gebruik van een \"us\"- toetsenbordindeling"
 msgid "Do you want to encrypt $NAME? type yes, no or h for help."
 msgstr "Wil je $NAME versleutelen? Typ yes, no of h voor hulp."
 
-# File: functions, line: 1360
-msgid "You can choose to install or not each of these graphical environments:"
-msgstr ""
-
-# File: functions, line: 1365
-#, sh-format
-msgid "Install $DESKTOP? "
-msgstr ""
-
-# File: functions, line: 1366
-# File: functions, line: 2484
-msgid "Please type yes or no: "
-msgstr "Typ yes of no: "
-
 # File: functions, line: 1386
 #, sh-format
-msgid "We are ready to do what you requested:\n"
+msgid ""
+"We are ready to do what you requested:\n"
 "Install Slint on this drive:\n"
 "$NAME $VEND $MOD size ${SIZEG}G"
-msgstr "We zijn nu klaar om te doen wat je vroeg:\n"
+msgstr ""
+"We zijn nu klaar om te doen wat je vroeg:\n"
 "Het installeren van Slint op $NAME $VEND $MOD met grootte ${SIZEG}G"
 
 # File: functions, line: 1390
@@ -593,12 +712,14 @@ msgstr "Alle eerder hierop opgeslagen gegevens zullen worden gewist."
 
 # File: functions, line: 1396
 #, sh-format
-msgid "We are ready to do what you requested:\n"
+msgid ""
+"We are ready to do what you requested:\n"
 "Install Slint on this partition:\n"
 "$NAME, size ${SIZEG}G, file system $FSTYPE\n"
 "All data previously stored on it will be deleted but the contents of\n"
 "other partitions on $PKNAME will be preserved."
-msgstr "We zijn nu klaar om te doen wat je hebt gevraagd:\n"
+msgstr ""
+"We zijn nu klaar om te doen wat je hebt gevraagd:\n"
 "Het installeren van Slint op partitie:\n"
 "$NAME, grootte ${SIZEG}G en bestandssysteem $FSTYPE\n"
 "Alle hierop aanwezige gegevens zullen worden verwijderd maar de\n"
@@ -615,7 +736,8 @@ msgstr "De Slint root-partitie heeft een grootte van ${ROOTSIZE}G."
 
 # File: functions, line: 1415
 #, sh-format
-msgid "A \"$ADDEDPARTNAME\" partition of size ${ADDEDPARTSIZE}G will be set up."
+msgid ""
+"A \"$ADDEDPARTNAME\" partition of size ${ADDEDPARTSIZE}G will be set up."
 msgstr "Een partitie \"$ADDEDPARTNAME\" van ${ADDEDPARTSIZE}G wordt ingesteld."
 
 # File: functions, line: 1421
@@ -627,19 +749,12 @@ msgstr "Er blijft ${GAVAILABLE}G vrije ruimte over na de laatste partitie."
 msgid "Partitions listed below will be accessible:"
 msgstr "De hieronder weergegeven partities zullen toegankelijk zijn:"
 
-# File: functions, line: 1455
-msgid "No graphical environment will be initially installed."
-msgstr ""
-
-# File: functions, line: 1460
-#, sh-format
-msgid "$DESKTOP will be installed."
-msgstr ""
-
 # File: functions, line: 1466
-msgid "If you confirm these settings they will be applied,\n"
+msgid ""
+"If you confirm these settings they will be applied,\n"
 "else you will go back to the greeting screen of the installer."
-msgstr "Als je deze instellingen bevestigd zullen ze worden toegepast, anders\n"
+msgstr ""
+"Als je deze instellingen bevestigd zullen ze worden toegepast, anders\n"
 "keer je terug naar het welkomstscherm van het installatieprogramma."
 
 # File: functions, line: 1470
@@ -658,24 +773,32 @@ msgstr "We bereiden $DRIVEPATH voor om Slint op te kunnen installeren..."
 # File: functions, line: 1495
 #, sh-format
 msgid "We will now record the passphrase to use to unlock the drive $DRIVEPATH"
-msgstr "We leggen nu de wachtwoordzin vast waarmee de schijf $DRIVEPATH\n"
+msgstr ""
+"We leggen nu de wachtwoordzin vast waarmee de schijf $DRIVEPATH\n"
 "ontsleuteld kan worden"
 
 # File: functions, line: 1497
-msgid "It should include at least one capital letter, one lower case letter,\n"
+msgid ""
+"It should include at least one capital letter, one lower case letter,\n"
 "one digit and one punctuation sign and have at least 8 characters.\n"
 "Write it in a safe place first!"
-msgstr "Het moet ten minste één hoofdletter, één kleine letter,\n"
+msgstr ""
+"Het moet ten minste één hoofdletter, één kleine letter,\n"
 "één cijfer en één leesteken bevatten en bestaan uit ten minste\n"
 "8 karakters. Schrijf het meteen op en bewaar het op een veilige plaats!"
 
 # File: functions, line: 1506
 #, sh-format
-msgid "\n"
-"You are currently using a \"$KEYMAP\" keyboard map, but when you will type the\n"
-"passphrase to unlock the drive a \"us\" keyboard map will be set up. For this\n"
-"reason we will now display the typed characters using an \"us\" keyboard map.\n"
-msgstr "\n"
+msgid ""
+"\n"
+"You are currently using a \"$KEYMAP\" keyboard map, but when you will type "
+"the\n"
+"passphrase to unlock the drive a \"us\" keyboard map will be set up. For "
+"this\n"
+"reason we will now display the typed characters using an \"us\" keyboard "
+"map.\n"
+msgstr ""
+"\n"
 "Je gebruikt momenteel een \"$KEYMAP\"-toetsenbordindeling, maar tijdens het\n"
 "invoeren van de wachtwoordzin om het station te ontgrendelen wordt een\n"
 "\"VS\"-toetsenbord ingesteld. Daarom zullen de ingevoerde karakters worden\n"
@@ -733,9 +856,11 @@ msgid "Generating a decryption keyfile..."
 msgstr "Decryptie-sleutelbestand genereren..."
 
 # File: functions, line: 1858
-msgid "The user \"root\" has all rights on the system, including to wipe it.\n"
+msgid ""
+"The user \"root\" has all rights on the system, including to wipe it.\n"
 "This status should be accessed only with a good password."
-msgstr "Gebruiker \"root\" heeft alle rechten op het systeem inclusief het volledig\n"
+msgstr ""
+"Gebruiker \"root\" heeft alle rechten op het systeem inclusief het volledig\n"
 "wissen ervan.\n"
 "Deze status zou alleen toegankelijk mogen zijn met een sterk wachtwoord."
 
@@ -758,10 +883,12 @@ msgid "Passwords do not match. please try again."
 msgstr "Wachtwoord komt niet overeen, probeer het nogmaals."
 
 # File: functions, line: 1899
-msgid "We will now set up an account for a regular user.\n"
+msgid ""
+"We will now set up an account for a regular user.\n"
 "Other user accounts can be set up after installation.\n"
 "We need to know under which name this user will log in to access Slint."
-msgstr "We maken nu een account voor een gewone gebruiker.\n"
+msgstr ""
+"We maken nu een account voor een gewone gebruiker.\n"
 "Meer gebruikersaccounts kunnen na de installatie worden gemaakt.\n"
 "We vragen je nu de naam waarmee deze gebruiker bij Slint zal inloggen."
 
@@ -774,14 +901,28 @@ msgid "The username should not begin with a '_'"
 msgstr "De gebruikersnaam mag niet beginnen met '_'"
 
 # File: functions, line: 1915
-msgid "The user name should only contains non accented lower case letters, digits\n"
+msgid ""
+"The user name should only contains non accented lower case letters, digits\n"
 "from 0 to 9, '_' or '-'"
-msgstr "De gebruikersnaam mag alleen accentloze kleine letters,\n"
+msgstr ""
+"De gebruikersnaam mag alleen accentloze kleine letters,\n"
 "de cijfers 0 tot en met 9, '_' of '-'bevatten"
+
+#
+# File: functions, line: 1938
+msgid "Please select the root file system for the automatic partitioning."
+msgstr ""
+
+# File: functions, line: 2232
+#, fuzzy
+msgid "Press Enter for ext4, type btrfs for btrfs or h for help: "
+msgstr ""
+"Druk op Enter om de browser te starten of h voor hulp bij het gebruik ervan: "
 
 # File: functions, line: 1929
 msgid "Blind users can run Slint with a Braille device or a screen reader."
-msgstr "Visueel beperkte gebruikers kunnen Slint met een Braille-apparaat of een\n"
+msgstr ""
+"Visueel beperkte gebruikers kunnen Slint met een Braille-apparaat of een\n"
 "schermlezer gebruiken."
 
 # File: functions, line: 1932
@@ -795,7 +936,8 @@ msgstr "Wil je Slint in een console starten of in grafische modus?"
 
 # File: functions, line: 1950
 msgid "Type c for console or g for graphical, or h for help then press Enter: "
-msgstr "Typ c voor console, g voor grafische modus of h voor hulp en druk op Enter: "
+msgstr ""
+"Typ c voor console, g voor grafische modus of h voor hulp en druk op Enter: "
 
 # File: functions, line: 1974
 msgid "In the next dialog, you will choose the language for your Slint System."
@@ -811,7 +953,8 @@ msgid "Please wait..."
 msgstr "Even geduld..."
 
 # File: functions, line: 2040
-msgid "An internet connection would allow to get software packages newer than\n"
+msgid ""
+"An internet connection would allow to get software packages newer than\n"
 "those shipped in the ISO, but we couldn't get a wired connection."
 msgstr ""
 
@@ -850,7 +993,8 @@ msgstr "Een WPA wachtwoordzin moet tussen de 8 en 63 karakters bevatten"
 
 # File: functions, line: 2169
 msgid "Wrong passphrase. Press Enter to try again or type q to quit: "
-msgstr "Onjuiste wachtwoordzin.\n"
+msgstr ""
+"Onjuiste wachtwoordzin.\n"
 "Druk op Enter om het opnieuw te proberen of q om te annuleren: "
 
 # File: functions, line: 2182
@@ -881,7 +1025,8 @@ msgstr "Wanneer je klaar bent druk je q om de browser af te sluiten."
 
 # File: functions, line: 2232
 msgid "Press Enter to start the browser or type h for help on its usage: "
-msgstr "Druk op Enter om de browser te starten of h voor hulp bij het gebruik ervan: "
+msgstr ""
+"Druk op Enter om de browser te starten of h voor hulp bij het gebruik ervan: "
 
 # File: functions, line: 2252
 #, sh-format
@@ -906,9 +1051,11 @@ msgid "Is $PROPOSEDTZ the current time zone? type yes or no: "
 msgstr "Is $PROPOSEDTZ de huidige tijdzone? Type yes of no: "
 
 # File: functions, line: 2331
-msgid "You can set the time zone now, or accept the default value (UTC) and modify\n"
+msgid ""
+"You can set the time zone now, or accept the default value (UTC) and modify\n"
 "this setting after installation."
-msgstr "Je kunt nu de tijdzone instellen of de standaard (UTC) accepteren\n"
+msgstr ""
+"Je kunt nu de tijdzone instellen of de standaard (UTC) accepteren\n"
 "en deze instelling na de installatie wijzigen."
 
 # File: functions, line: 2335
@@ -920,8 +1067,14 @@ msgid "We will now install all packages. This takes about 10 to 40 minutes."
 msgstr "We installeren nu alle pakketten. Dit duurt 10 tot 40 minuten."
 
 # File: functions, line: 2482
-msgid "Do you want a short description of each package during its installation?"
+msgid ""
+"Do you want a short description of each package during its installation?"
 msgstr "Wil je tijdens de installatie een korte beschrijving van elk pakket?"
+
+# File: functions, line: 1366
+# File: functions, line: 2484
+msgid "Please type yes or no: "
+msgstr "Typ yes of no: "
 
 # File: functions, line: 2490
 msgid "Installing the packages. Please be patient."
@@ -933,36 +1086,42 @@ msgstr "Installatie van pakketten voorbereiden..."
 
 # File: functions, line: 2639
 # File: functions, line: 2772
-msgid "Please type the machine name or \"hostname\" and press Enter or just\n"
+msgid ""
+"Please type the machine name or \"hostname\" and press Enter or just\n"
 "press Enter to accept the default name \"slint\"."
-msgstr "Typ alsjeblieft de naam voor de machine oftewel de \"hostname\" en\n"
+msgstr ""
+"Typ alsjeblieft de naam voor de machine oftewel de \"hostname\" en\n"
 "druk Enter of meteen Enter om de standaard naam \"slint\" te accepteren."
 
 # File: functions, line: 2642
 msgid "Machine name[slint]: "
 msgstr "Machinenaam[slint]: "
 
-# File: functions, line: 2665
-msgid "Please select a default desktop among those listed below."
+# File: functions, line: 2799
+msgid ""
+"Please select a default desktop among those listed below.\n"
+"mate is the most accessible with a screen reader."
 msgstr ""
+"Kies de standaard desktopomgeving uit de lijst hieronder,\n"
+"Mate is het best met schermlezer toegankelijk."
 
-# File: functions, line: 2667
-msgid "mate is the most accessible with a screen reader."
+# File: functions, line: 2802
+msgid ""
+"i3 is also accessible. If you need speech, preferably type i38 before "
+"starting it."
 msgstr ""
-
-# File: functions, line: 2669
-msgid "i3 is accessible. If you need speech, install I38 and run i38 before starting it."
-msgstr ""
+"i3 is ook toegankelijk. Als je spraak wilt gebruiken typ je bij voorkeur i38 "
+"voor het starten daarvan."
 
 # File: functions, line: 2672
 # File: functions, line: 2805
 msgid "Your choice: "
 msgstr "Je keuze: "
 
-# File: functions, line: 2679
-# File: functions, line: 2812
+#
+# File: functions, line: 2768
 #, sh-format
-msgid "$session is not an available desktop."
+msgid "$session is not an available desktops."
 msgstr ""
 
 # File: functions, line: 2684
@@ -970,20 +1129,6 @@ msgstr ""
 #, sh-format
 msgid "$session has been chosen."
 msgstr "$session is gekozen."
-
-# File: functions, line: 2775
-msgid "Machine name[slackware]: "
-msgstr ""
-
-# File: functions, line: 2799
-msgid "Please select a default desktop among those listed below.\n"
-"mate is the most accessible with a screen reader."
-msgstr "Kies de standaard desktopomgeving uit de lijst hieronder,\n"
-"Mate is het best met schermlezer toegankelijk."
-
-# File: functions, line: 2802
-msgid "i3 is also accessible. If you need speech, preferably type i38 before starting it."
-msgstr "i3 is ook toegankelijk. Als je spraak wilt gebruiken typ je bij voorkeur i38 voor het starten daarvan."
 
 # File: functions, line: 2907
 msgid "building an initramfs..."
@@ -998,17 +1143,20 @@ msgid "Building the GRUB boot menu..."
 msgstr "Het GRUB-opstartmenu opbouwen..."
 
 # File: functions, line: 2987
-msgid "Installation and initial configuration of Slint are complete.\n"
+msgid ""
+"Installation and initial configuration of Slint are complete.\n"
 "If you want a preview of the boot menu displayed after rebooting, type now:\n"
 "chroot /SLINT list_boot_entries\n"
 "To exit press q (not Alt+F4 in this context) then y.\n"
-"To quit the installer and start your new Slint remove the installation media\n"
+"To quit the installer and start your new Slint remove the installation "
+"media\n"
 "then type 'reboot' or press Ctrl+Alt+Del."
-msgstr "De installatie en eerste configuratie van Slint zijn voltooid.\n"
+msgstr ""
+"De installatie en eerste configuratie van Slint zijn voltooid.\n"
 "Als je een voorbeeld wilt zien van het opstartmenu zoals dat zal worden\n"
 "weergegeven na het opnieuw opstarten typ je nu:\n"
 "chroot /SLINT list_boot_entries\n"
 "Druk q om te stoppen (geen Alt+F4 in deze context) en dan y.\n"
 "Om het installatieprogamma te verlaten en Slint opnieuw op te starten\n"
-"verwijder je het installatiemedium en typ je 'reboot' en Enter of Ctrl-Alt-Del."
-
+"verwijder je het installatiemedium en typ je 'reboot' en Enter of Ctrl-Alt-"
+"Del."

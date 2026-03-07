@@ -707,55 +707,63 @@ msgid ""
 "from 0 to 9, '_' or '-'"
 msgstr ""
 #
-# File: functions, line: 1931
+# File: functions, line: 1938
+msgid "Please select the root file system for the automatic partitioning."
+msgstr ""
+#
+# File: functions, line: 1940
+msgid "Press Enter for ext4, type btrfs for btrfs or h for help: "
+msgstr ""
+#
+# File: functions, line: 1947
 msgid "Blind users can run Slint with a Braille device or a screen reader."
 msgstr ""
 #
-# File: functions, line: 1934
+# File: functions, line: 1950
 msgid "Will you use a Braille device? Please answer yes or no: "
 msgstr ""
 #
 #. Choose the startup mode
-# File: functions, line: 1950
+# File: functions, line: 1966
 msgid "Do you want to start Slint in a console or in graphical mode?"
 msgstr ""
 #
-# File: functions, line: 1953
+# File: functions, line: 1969
 msgid "Type c for console or g for graphical, or h for help then press Enter: "
 msgstr ""
 #
-# File: functions, line: 1977
+# File: functions, line: 1993
 msgid "In the next dialog, you will choose the language for your Slint System."
 msgstr ""
 #
-# File: functions, line: 1979
+# File: functions, line: 1995
 msgid "Press Enter to continue:"
 msgstr ""
 #
-# File: functions, line: 1983
-# File: functions, line: 2180
+# File: functions, line: 1999
+# File: functions, line: 2196
 msgid "Please wait..."
 msgstr ""
 #
-# File: functions, line: 2043
+# File: functions, line: 2059
 msgid ""
 "An internet connection would allow to get software packages newer than\n"
 "those shipped in the ISO, but we couldn't get a wired connection."
 msgstr ""
 #
-# File: functions, line: 2047
+# File: functions, line: 2063
 msgid "Should we try to get a wifi connection? Please type yes or no: "
 msgstr ""
 #
-# File: functions, line: 2061
+# File: functions, line: 2077
 msgid "Scanning the wifi networks..."
 msgstr ""
 #
-# File: functions, line: 2103
+# File: functions, line: 2119
 msgid "No wifi network detected."
 msgstr ""
 #
-# File: functions, line: 2115
+# File: functions, line: 2131
 msgid "Network number or name (SSID) or l to get a list: "
 msgstr ""
 #
