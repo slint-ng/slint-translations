@@ -930,11 +930,8 @@ msgid "Please select the root file system for the automatic partitioning."
 msgstr ""
 
 # File: functions, line: 2232
-#, fuzzy
 msgid "Press Enter for ext4, type btrfs for btrfs or h for help: "
 msgstr ""
-"Prima Enter para iniciar o navegador de Internet ou escreva h para obter "
-"ajuda sobre a sua utilização: "
 
 # File: functions, line: 1929
 msgid "Blind users can run Slint with a Braille device or a screen reader."
